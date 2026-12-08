@@ -1,0 +1,32 @@
+SOHEL & SAKINA — DEPLOYMENT NOTES
+
+Files required in the same published folder:
+1. index.html (the new invitation page; already named correctly)
+2. opening-watercolor.mp4
+3. details-swing-latest.mp4
+4. assets/ (poster images — upload the whole folder)
+5. sohel-sakina-walima.ics (for the Apple / Outlook calendar option)
+
+IMPORTANT: The MP4 files are not embedded in the HTML. They must be uploaded as separate files with the exact names above. File names are case-sensitive on many hosts. Keep the assets folder beside index.html so the posters load.
+
+FIXES IN THIS REVISION
+- Mobile floral side artwork is narrowed and softened so it stays at the edges and leaves a wider reading column.
+- Small-screen text spacing and content widths are adjusted to reduce overlap.
+- Opening video now falls through to the invitation within 12 seconds if the MP4 is missing, unsupported, stalled, or autoplay is blocked.
+
+RENDER STATIC SITE
+- Set the publish directory to the folder containing index.html and both MP4 files.
+- Open the deployed URL on a phone and test the envelope, opening clip, scratch reveal, countdown, swipe card, and map link.
+- If the video still does not play, open the MP4 URL directly in the phone browser. A 404 means the file is not uploaded to the published folder or its name/path does not match.
+
+The HTML JavaScript syntax has been checked. This is not a substitute for testing the deployed site on actual iOS and Android devices.
+
+NEW DESIGN — ROSE & GOLD EDITION
+- The new page is `index.html`. The original HTML is kept as `Sohel & Sakina – A Royal Celebration of Love.html` for reference.
+- Also upload the entire `assets` folder (poster images) and `sohel-sakina-walima.ics`.
+- The new page uses `opening-watercolor.mp4` for the opening background and `details-swing-latest.mp4` for the formal section. `opening-watercolor1.mp4` is not used by this version.
+- Google Fonts are used for the typography, so an internet connection gives the intended look. The page still works offline with fallback fonts.
+- Online RSVP is intentionally not included. The “Will You Join Us?” section offers Add to Calendar and Get Directions instead.
+- The new page keeps the scratch-to-reveal date, countdown, swipe-to-reveal Walima card, music toggle, and slow auto-scroll.
+- Test on a phone: open the invitation, check both videos, scratch the heart, swipe the Walima card, open the calendar options, and try the menu and music buttons.
+

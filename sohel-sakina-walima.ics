@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sohel and Sakina//Walima Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sohel-sakina-walima-20270109@invitation.local
+DTSTAMP:20261208T000000Z
+DTSTART:20270109T133000Z
+DTEND:20270109T180000Z
+SUMMARY:Sohel & Sakina - Walima
+LOCATION:The W Lawn\, SV Rd\, Jogeshwari West\, Mumbai\, Maharashtra 400102
+DESCRIPTION:Join us for the Walima celebration of Sohel Shaikh and Sakina Shaikh. We would be honoured to celebrate with you.
+END:VEVENT
+END:VCALENDAR
